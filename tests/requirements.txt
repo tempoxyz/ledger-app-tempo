@@ -1,3 +1,3 @@
-ledger_app_clients.ethereum
-pytest
-ragger[speculos,ledgercomm]
+ledger_app_clients.ethereum>=0.4.0
+pytest>=8.0.0
+ragger[speculos,ledgercomm]>=1.40.0
